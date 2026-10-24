@@ -17,7 +17,7 @@ Türkiye'deki teknoloji ekosistemine dair kurumsal yetenek programları, yerli y
 Bu deponun amacı; öğrencilerin, mühendislerin, yatırımcıların ve teknoloji meraklılarının Türkiye'deki teknolojik imkanlara, Ar-Ge merkezlerine ve yerli üretim yazılımlara tek bir noktadan ulaşmasını sağlamaktır.
 
 <!-- STATS_START -->
-> 📊 **Ekosistem Özeti:** **24** Kategori | **298** Şirket, Girişim ve Program | **5** Kapsamlı Sektör Rehberi
+> 📊 **Ekosistem Özeti:** **24** Kategori | **298** Şirket, Girişim ve Program | **7** Kapsamlı Sektör Rehberi
 <!-- STATS_END -->
 
 ---
@@ -29,6 +29,8 @@ Bu deponun amacı; öğrencilerin, mühendislerin, yatırımcıların ve teknolo
   - [🤖 Yapay Zeka & Veri Bilimi Rehberi](docs/guides/yapay-zeka.md)
   - [💳 Fintech & Ödeme Sistemleri Rehberi](docs/guides/fintech.md)
   - [🚀 Girişimcilik & Yatırım Ekosistemi Rehberi](docs/guides/girisimcilik.md)
+  - [🛡️ Siber Güvenlik Kariyer Rehberi](docs/guides/siber-guvenlik.md)
+  - [☁️ Bulut Bilişim & DevOps Rehberi](docs/guides/bulut-ve-devops.md)
 - `data/ecosystem.json`: Tüm ekosistemin programlanabilir, senkronize JSON formatındaki veri tabanı.
 - `scripts/`: Markdown-JSON senkronizasyonu (`sync_ecosystem.py`), format doğrulayıcı (`validate.py`) ve bağlantı kontrol (`link_checker.py`) otomasyon araçları.
 - `assets/`: Banner, logo ve görsel materyaller.
