@@ -550,3 +550,7 @@ Bu liste topluluk desteği ile büyümektedir. Eksik olduğunu düşündüğün�
 Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
 
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
